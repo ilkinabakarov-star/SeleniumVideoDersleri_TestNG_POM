@@ -1,0 +1,27 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+        K27 CrossBrowserTestler package'indaki
+        3 Class'i sirali olarak
+        hem chrome, hem de firefox ile calistirin
+-->
+
+<suite name="CrossBrowser Testleri">
+    <test name="Chrome ile calisicak classlar">
+        <parameter name="Kullanilacak browser" value="Chrome"></parameter>
+        <packages>
+            <package name="tests.K27_CrossBrowserTestler"></package>
+        </packages>
+    </test>
+
+
+    <test name="Firefox ile calisicak classlar">
+        <parameter name="Kullanilacak browser" value="Firefox"></parameter>
+        <packages>
+            <package name="tests.K27_CrossBrowserTestler"></package>
+        </packages>
+    </test>
+
+
+
+</suite>
